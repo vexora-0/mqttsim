@@ -1,0 +1,233 @@
+{"level":"info","message":"=== Zoe MQTT Simulator Starting ===","timestamp":"2025-09-20 16:42:04"}
+{"apiEnabled":true,"level":"info","machineId":"67ca9f5164a86de336b455e3","message":"Configuration loaded successfully","mqttBroker":"wss://jedfe9bd.ala.asia-southeast1.emqxsl.com:8084/mqtt","timestamp":"2025-09-20 16:42:04"}
+{"level":"info","message":"Connecting to MQTT broker...","timestamp":"2025-09-20 16:42:04"}
+{"level":"info","message":"Connecting to MQTT broker: wss://jedfe9bd.ala.asia-southeast1.emqxsl.com:8084/mqtt","timestamp":"2025-09-20 16:42:04"}
+{"level":"info","message":"Connected to MQTT broker successfully","timestamp":"2025-09-20 16:42:05"}
+{"level":"info","message":"Starting API server...","timestamp":"2025-09-20 16:42:05"}
+{"level":"info","message":"API server started on port 3001","timestamp":"2025-09-20 16:42:05"}
+{"level":"info","message":"Dashboard available at: http://localhost:3001","timestamp":"2025-09-20 16:42:05"}
+{"level":"info","message":"=== Zoe MQTT Simulator Started Successfully ===","timestamp":"2025-09-20 16:42:05"}
+{"apiEnabled":true,"apiPort":3001,"dashboardUrl":"http://localhost:3001","errorSimulationRate":"5.0%","feedbackTopic":"zoe/feedback/67ca9f5164a86de336b455e3","inputTopic":"zoe/input/67ca9f5164a86de336b455e3","level":"info","logLevel":"info","machineId":"67ca9f5164a86de336b455e3","machineName":"Test Zoe Machine","message":"System Information:","randomDelaysEnabled":true,"timestamp":"2025-09-20 16:42:05"}
+{"1":{"currentLevel":500,"maxLevel":1000,"name":"Water"},"14":{"currentLevel":300,"maxLevel":600,"name":"Base Liquid"},"17":{"currentLevel":200,"maxLevel":400,"name":"Sugar Syrup"},"2":{"currentLevel":450,"maxLevel":800,"name":"Chocolate Syrup"},"3":{"currentLevel":380,"maxLevel":800,"name":"Vanilla Syrup"},"4":{"currentLevel":620,"maxLevel":1000,"name":"Milk"},"level":"info","message":"Dispenser Configuration:","timestamp":"2025-09-20 16:42:05"}
+{"level":"info","message":"Subscribed to input topic: zoe/input/67ca9f5164a86de336b455e3","timestamp":"2025-09-20 16:42:06"}
+{"level":"info","message":"Received SIGINT, shutting down gracefully...","timestamp":"2025-09-20 16:43:41"}
+{"level":"info","message":"=== Zoe MQTT Simulator Starting ===","timestamp":"2025-09-20 16:43:46"}
+{"apiEnabled":true,"level":"info","machineId":"67ca9f5164a86de336b455e3","message":"Configuration loaded successfully","mqttBroker":"wss://jedfe9bd.ala.asia-southeast1.emqxsl.com:8084/mqtt","timestamp":"2025-09-20 16:43:46"}
+{"level":"info","message":"Connecting to MQTT broker...","timestamp":"2025-09-20 16:43:46"}
+{"level":"info","message":"Connecting to MQTT broker: wss://jedfe9bd.ala.asia-southeast1.emqxsl.com:8084/mqtt","timestamp":"2025-09-20 16:43:46"}
+{"level":"info","message":"Connected to MQTT broker successfully","timestamp":"2025-09-20 16:43:47"}
+{"level":"info","message":"Starting API server...","timestamp":"2025-09-20 16:43:47"}
+{"level":"info","message":"API server started on port 3001","timestamp":"2025-09-20 16:43:47"}
+{"level":"info","message":"Dashboard available at: http://localhost:3001","timestamp":"2025-09-20 16:43:47"}
+{"level":"info","message":"=== Zoe MQTT Simulator Started Successfully ===","timestamp":"2025-09-20 16:43:47"}
+{"apiEnabled":true,"apiPort":3001,"dashboardUrl":"http://localhost:3001","errorSimulationRate":"5.0%","feedbackTopic":"zoe/67ca9f5164a86de336b455e3/feedback","inputTopic":"zoe/67ca9f5164a86de336b455e3/input","level":"info","logLevel":"info","machineId":"67ca9f5164a86de336b455e3","machineName":"Test Zoe Machine","message":"System Information:","randomDelaysEnabled":true,"timestamp":"2025-09-20 16:43:47"}
+{"1":{"currentLevel":500,"maxLevel":1000,"name":"Water"},"14":{"currentLevel":300,"maxLevel":600,"name":"Base Liquid"},"17":{"currentLevel":200,"maxLevel":400,"name":"Sugar Syrup"},"2":{"currentLevel":450,"maxLevel":800,"name":"Chocolate Syrup"},"3":{"currentLevel":380,"maxLevel":800,"name":"Vanilla Syrup"},"4":{"currentLevel":620,"maxLevel":1000,"name":"Milk"},"level":"info","message":"Dispenser Configuration:","timestamp":"2025-09-20 16:43:47"}
+{"level":"info","message":"Subscribed to input topic: zoe/67ca9f5164a86de336b455e3/input","timestamp":"2025-09-20 16:43:47"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:43:54"}
+{"level":"info","message":"Starting drink preparation workflow","timestamp":"2025-09-20 16:43:54"}
+{"level":"info","message":"State changed: idle -> got","timestamp":"2025-09-20 16:43:54"}
+{"level":"info","message":"State changed: got -> cup_placed","timestamp":"2025-09-20 16:43:55"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:43:56"}
+{"currentState":"cup_placed","level":"warn","message":"Received start command while not idle","timestamp":"2025-09-20 16:43:56"}
+{"level":"info","message":"State changed: cup_placed -> dispensing","timestamp":"2025-09-20 16:43:59"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:43:59"}
+{"currentState":"dispensing","level":"warn","message":"Received start command while not idle","timestamp":"2025-09-20 16:43:59"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: r-5-40:16-170||2|1","timestamp":"2025-09-20 16:43:59"}
+{"currentState":"dispensing","level":"warn","message":"Received start command while not idle","timestamp":"2025-09-20 16:43:59"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: r-5-40:16-170||2|1","timestamp":"2025-09-20 16:44:02"}
+{"currentState":"dispensing","level":"warn","message":"Received start command while not idle","timestamp":"2025-09-20 16:44:02"}
+{"level":"info","message":"State changed: dispensing -> blending","timestamp":"2025-09-20 16:44:02"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: r-5-40:16-170||2|1","timestamp":"2025-09-20 16:44:05"}
+{"currentState":"blending","level":"warn","message":"Received start command while not idle","timestamp":"2025-09-20 16:44:05"}
+{"level":"info","message":"State changed: blending -> drink_ready","timestamp":"2025-09-20 16:44:13"}
+{"level":"info","message":"Drink preparation completed successfully","timestamp":"2025-09-20 16:44:15"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:44:25"}
+{"level":"info","message":"Starting drink preparation workflow","timestamp":"2025-09-20 16:44:25"}
+{"level":"info","message":"State changed: idle -> got","timestamp":"2025-09-20 16:44:25"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:44:28"}
+{"currentState":"got","level":"warn","message":"Received start command while not idle","timestamp":"2025-09-20 16:44:28"}
+{"level":"info","message":"State changed: got -> cup_placed","timestamp":"2025-09-20 16:44:30"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:44:31"}
+{"currentState":"cup_placed","level":"warn","message":"Received start command while not idle","timestamp":"2025-09-20 16:44:31"}
+{"level":"info","message":"State changed: cup_placed -> dispensing","timestamp":"2025-09-20 16:44:35"}
+{"level":"info","message":"State changed: dispensing -> blending","timestamp":"2025-09-20 16:44:38"}
+{"level":"info","message":"State changed: blending -> drink_ready","timestamp":"2025-09-20 16:44:50"}
+{"level":"info","message":"Drink preparation completed successfully","timestamp":"2025-09-20 16:44:56"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_initiated","timestamp":"2025-09-20 16:47:22"}
+{"level":"warn","message":"Unhandled input message: process_initiated","timestamp":"2025-09-20 16:47:22"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_initiated","timestamp":"2025-09-20 16:47:25"}
+{"level":"warn","message":"Unhandled input message: process_initiated","timestamp":"2025-09-20 16:47:25"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_initiated","timestamp":"2025-09-20 16:47:27"}
+{"level":"warn","message":"Unhandled input message: process_initiated","timestamp":"2025-09-20 16:47:27"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_initiated","timestamp":"2025-09-20 16:48:28"}
+{"level":"warn","message":"Unhandled input message: process_initiated","timestamp":"2025-09-20 16:48:28"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_initiated","timestamp":"2025-09-20 16:48:30"}
+{"level":"warn","message":"Unhandled input message: process_initiated","timestamp":"2025-09-20 16:48:30"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_initiated","timestamp":"2025-09-20 16:48:34"}
+{"level":"warn","message":"Unhandled input message: process_initiated","timestamp":"2025-09-20 16:48:34"}
+{"level":"info","message":"Received SIGINT, shutting down gracefully...","timestamp":"2025-09-20 16:50:02"}
+{"level":"info","message":"=== Zoe MQTT Simulator Starting ===","timestamp":"2025-09-20 16:50:07"}
+{"apiEnabled":true,"level":"info","machineId":"67ca9f5164a86de336b455e3","message":"Configuration loaded successfully","mqttBroker":"wss://jedfe9bd.ala.asia-southeast1.emqxsl.com:8084/mqtt","timestamp":"2025-09-20 16:50:07"}
+{"level":"info","message":"Connecting to MQTT broker...","timestamp":"2025-09-20 16:50:07"}
+{"level":"info","message":"Connecting to MQTT broker: wss://jedfe9bd.ala.asia-southeast1.emqxsl.com:8084/mqtt","timestamp":"2025-09-20 16:50:07"}
+{"level":"info","message":"Connected to MQTT broker successfully","timestamp":"2025-09-20 16:50:08"}
+{"level":"info","message":"Starting API server...","timestamp":"2025-09-20 16:50:08"}
+{"level":"info","message":"API server started on port 3001","timestamp":"2025-09-20 16:50:08"}
+{"level":"info","message":"Dashboard available at: http://localhost:3001","timestamp":"2025-09-20 16:50:08"}
+{"level":"info","message":"=== Zoe MQTT Simulator Started Successfully ===","timestamp":"2025-09-20 16:50:08"}
+{"apiEnabled":true,"apiPort":3001,"dashboardUrl":"http://localhost:3001","errorSimulationRate":"5.0%","feedbackTopic":"zoe/67ca9f5164a86de336b455e3/feedback","inputTopic":"zoe/67ca9f5164a86de336b455e3/input","level":"info","logLevel":"info","machineId":"67ca9f5164a86de336b455e3","machineName":"Test Zoe Machine","message":"System Information:","randomDelaysEnabled":true,"timestamp":"2025-09-20 16:50:08"}
+{"1":{"currentLevel":500,"maxLevel":1000,"name":"Water"},"14":{"currentLevel":300,"maxLevel":600,"name":"Base Liquid"},"17":{"currentLevel":200,"maxLevel":400,"name":"Sugar Syrup"},"2":{"currentLevel":450,"maxLevel":800,"name":"Chocolate Syrup"},"3":{"currentLevel":380,"maxLevel":800,"name":"Vanilla Syrup"},"4":{"currentLevel":620,"maxLevel":1000,"name":"Milk"},"level":"info","message":"Dispenser Configuration:","timestamp":"2025-09-20 16:50:08"}
+{"level":"info","message":"Subscribed to input topic: zoe/67ca9f5164a86de336b455e3/input","timestamp":"2025-09-20 16:50:08"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_initiated","timestamp":"2025-09-20 16:50:10"}
+{"level":"warn","message":"Unhandled input message: process_initiated","timestamp":"2025-09-20 16:50:10"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_started","timestamp":"2025-09-20 16:50:24"}
+{"level":"warn","message":"Unhandled input message: process_started","timestamp":"2025-09-20 16:50:24"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:50:48"}
+{"level":"info","message":"Received start_drink command - responding with got","timestamp":"2025-09-20 16:50:48"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:52:12"}
+{"currentState":"got","level":"warn","message":"Received start_drink while not idle","timestamp":"2025-09-20 16:52:12"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:52:17"}
+{"currentState":"got","level":"warn","message":"Received start_drink while not idle","timestamp":"2025-09-20 16:52:17"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:52:22"}
+{"currentState":"got","level":"warn","message":"Received start_drink while not idle","timestamp":"2025-09-20 16:52:22"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:52:44"}
+{"currentState":"got","level":"warn","message":"Received start_drink while not idle","timestamp":"2025-09-20 16:52:44"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:52:49"}
+{"currentState":"got","level":"warn","message":"Received start_drink while not idle","timestamp":"2025-09-20 16:52:49"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:52:54"}
+{"currentState":"got","level":"warn","message":"Received start_drink while not idle","timestamp":"2025-09-20 16:52:54"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:53:22"}
+{"currentState":"got","level":"warn","message":"Received start_drink while not idle","timestamp":"2025-09-20 16:53:22"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:53:27"}
+{"currentState":"got","level":"warn","message":"Received start_drink while not idle","timestamp":"2025-09-20 16:53:27"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:53:32"}
+{"currentState":"got","level":"warn","message":"Received start_drink while not idle","timestamp":"2025-09-20 16:53:32"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:54:08"}
+{"currentState":"got","level":"warn","message":"Received start_drink while not idle","timestamp":"2025-09-20 16:54:08"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:54:13"}
+{"currentState":"got","level":"warn","message":"Received start_drink while not idle","timestamp":"2025-09-20 16:54:13"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:54:18"}
+{"currentState":"got","level":"warn","message":"Received start_drink while not idle","timestamp":"2025-09-20 16:54:18"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:54:59"}
+{"currentState":"got","level":"warn","message":"Received start_drink while not idle","timestamp":"2025-09-20 16:54:59"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:55:04"}
+{"currentState":"got","level":"warn","message":"Received start_drink while not idle","timestamp":"2025-09-20 16:55:04"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:55:09"}
+{"currentState":"got","level":"warn","message":"Received start_drink while not idle","timestamp":"2025-09-20 16:55:09"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_initiated","timestamp":"2025-09-20 16:55:28"}
+{"level":"warn","message":"Unhandled input message: process_initiated","timestamp":"2025-09-20 16:55:28"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_started","timestamp":"2025-09-20 16:55:38"}
+{"level":"warn","message":"Unhandled input message: process_started","timestamp":"2025-09-20 16:55:38"}
+{"level":"info","message":"Received SIGINT, shutting down gracefully...","timestamp":"2025-09-20 16:55:43"}
+{"level":"info","message":"=== Zoe MQTT Simulator Starting ===","timestamp":"2025-09-20 16:55:48"}
+{"apiEnabled":true,"level":"info","machineId":"67ca9f5164a86de336b455e3","message":"Configuration loaded successfully","mqttBroker":"wss://jedfe9bd.ala.asia-southeast1.emqxsl.com:8084/mqtt","timestamp":"2025-09-20 16:55:48"}
+{"level":"info","message":"Connecting to MQTT broker...","timestamp":"2025-09-20 16:55:48"}
+{"level":"info","message":"Connecting to MQTT broker: wss://jedfe9bd.ala.asia-southeast1.emqxsl.com:8084/mqtt","timestamp":"2025-09-20 16:55:48"}
+{"level":"info","message":"Connected to MQTT broker successfully","timestamp":"2025-09-20 16:55:48"}
+{"level":"info","message":"Starting API server...","timestamp":"2025-09-20 16:55:48"}
+{"level":"info","message":"API server started on port 3001","timestamp":"2025-09-20 16:55:48"}
+{"level":"info","message":"Dashboard available at: http://localhost:3001","timestamp":"2025-09-20 16:55:48"}
+{"level":"info","message":"=== Zoe MQTT Simulator Started Successfully ===","timestamp":"2025-09-20 16:55:48"}
+{"apiEnabled":true,"apiPort":3001,"dashboardUrl":"http://localhost:3001","errorSimulationRate":"5.0%","feedbackTopic":"zoe/67ca9f5164a86de336b455e3/feedback","inputTopic":"zoe/67ca9f5164a86de336b455e3/input","level":"info","logLevel":"info","machineId":"67ca9f5164a86de336b455e3","machineName":"Test Zoe Machine","message":"System Information:","randomDelaysEnabled":true,"timestamp":"2025-09-20 16:55:48"}
+{"1":{"currentLevel":500,"maxLevel":1000,"name":"Water"},"14":{"currentLevel":300,"maxLevel":600,"name":"Base Liquid"},"17":{"currentLevel":200,"maxLevel":400,"name":"Sugar Syrup"},"2":{"currentLevel":450,"maxLevel":800,"name":"Chocolate Syrup"},"3":{"currentLevel":380,"maxLevel":800,"name":"Vanilla Syrup"},"4":{"currentLevel":620,"maxLevel":1000,"name":"Milk"},"level":"info","message":"Dispenser Configuration:","timestamp":"2025-09-20 16:55:48"}
+{"level":"info","message":"Subscribed to input topic: zoe/67ca9f5164a86de336b455e3/input","timestamp":"2025-09-20 16:55:49"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:56:07"}
+{"level":"info","message":"Received start_drink command - responding with got","timestamp":"2025-09-20 16:56:07"}
+{"level":"info","message":"State updated to: got","timestamp":"2025-09-20 16:56:07"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: timedout","timestamp":"2025-09-20 16:58:07"}
+{"level":"info","message":"Received timeout message - simulating no response","timestamp":"2025-09-20 16:58:07"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: timedout","timestamp":"2025-09-20 16:58:09"}
+{"level":"info","message":"Received timeout message - simulating no response","timestamp":"2025-09-20 16:58:09"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: timedout","timestamp":"2025-09-20 16:58:12"}
+{"level":"info","message":"Received timeout message - simulating no response","timestamp":"2025-09-20 16:58:12"}
+{"level":"info","message":"Received SIGINT, shutting down gracefully...","timestamp":"2025-09-20 16:58:31"}
+{"level":"info","message":"=== Zoe MQTT Simulator Starting ===","timestamp":"2025-09-20 16:58:37"}
+{"apiEnabled":true,"level":"info","machineId":"67ca9f5164a86de336b455e3","message":"Configuration loaded successfully","mqttBroker":"wss://jedfe9bd.ala.asia-southeast1.emqxsl.com:8084/mqtt","timestamp":"2025-09-20 16:58:37"}
+{"level":"info","message":"Connecting to MQTT broker...","timestamp":"2025-09-20 16:58:37"}
+{"level":"info","message":"Connecting to MQTT broker: wss://jedfe9bd.ala.asia-southeast1.emqxsl.com:8084/mqtt","timestamp":"2025-09-20 16:58:37"}
+{"level":"info","message":"Connected to MQTT broker successfully","timestamp":"2025-09-20 16:58:38"}
+{"level":"info","message":"Starting API server...","timestamp":"2025-09-20 16:58:38"}
+{"level":"info","message":"API server started on port 3001","timestamp":"2025-09-20 16:58:38"}
+{"level":"info","message":"Dashboard available at: http://localhost:3001","timestamp":"2025-09-20 16:58:38"}
+{"level":"info","message":"=== Zoe MQTT Simulator Started Successfully ===","timestamp":"2025-09-20 16:58:38"}
+{"apiEnabled":true,"apiPort":3001,"dashboardUrl":"http://localhost:3001","errorSimulationRate":"5.0%","feedbackTopic":"zoe/67ca9f5164a86de336b455e3/feedback","inputTopic":"zoe/67ca9f5164a86de336b455e3/input","level":"info","logLevel":"info","machineId":"67ca9f5164a86de336b455e3","machineName":"Test Zoe Machine","message":"System Information:","randomDelaysEnabled":true,"timestamp":"2025-09-20 16:58:38"}
+{"1":{"currentLevel":500,"maxLevel":1000,"name":"Water"},"14":{"currentLevel":300,"maxLevel":600,"name":"Base Liquid"},"17":{"currentLevel":200,"maxLevel":400,"name":"Sugar Syrup"},"2":{"currentLevel":450,"maxLevel":800,"name":"Chocolate Syrup"},"3":{"currentLevel":380,"maxLevel":800,"name":"Vanilla Syrup"},"4":{"currentLevel":620,"maxLevel":1000,"name":"Milk"},"level":"info","message":"Dispenser Configuration:","timestamp":"2025-09-20 16:58:38"}
+{"level":"info","message":"Subscribed to input topic: zoe/67ca9f5164a86de336b455e3/input","timestamp":"2025-09-20 16:58:38"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 16:58:40"}
+{"level":"info","message":"Received start_drink command - responding with got","timestamp":"2025-09-20 16:58:40"}
+{"level":"info","message":"State updated to: got","timestamp":"2025-09-20 16:58:40"}
+{"level":"info","message":"Sent cup_placed message after got","timestamp":"2025-09-20 16:58:43"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: r-5-40:16-170||2|1","timestamp":"2025-09-20 16:58:46"}
+{"level":"info","message":"Received recipe string - starting drink preparation workflow","timestamp":"2025-09-20 16:58:46"}
+{"level":"info","message":"State changed: cup_placed -> dispensing","timestamp":"2025-09-20 16:58:46"}
+{"level":"info","message":"Dispensing 2 ingredients","timestamp":"2025-09-20 16:58:46"}
+{"level":"info","message":"State changed: dispensing -> blending","timestamp":"2025-09-20 16:58:48"}
+{"level":"info","message":"State changed: blending -> drink_ready","timestamp":"2025-09-20 16:58:49"}
+{"level":"info","message":"Drink preparation completed successfully","timestamp":"2025-09-20 16:58:53"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_initiated","timestamp":"2025-09-20 17:00:36"}
+{"level":"warn","message":"Unhandled input message: process_initiated","timestamp":"2025-09-20 17:00:36"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_started","timestamp":"2025-09-20 17:00:48"}
+{"level":"warn","message":"Unhandled input message: process_started","timestamp":"2025-09-20 17:00:48"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_initiated","timestamp":"2025-09-20 17:03:10"}
+{"level":"warn","message":"Simulating message processing error","timestamp":"2025-09-20 17:03:10"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_initiated","timestamp":"2025-09-20 17:03:13"}
+{"level":"warn","message":"Unhandled input message: process_initiated","timestamp":"2025-09-20 17:03:13"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_started","timestamp":"2025-09-20 17:03:19"}
+{"level":"warn","message":"Unhandled input message: process_started","timestamp":"2025-09-20 17:03:19"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 17:03:35"}
+{"level":"info","message":"Received start_drink command - responding with got","timestamp":"2025-09-20 17:03:35"}
+{"level":"info","message":"State updated to: got","timestamp":"2025-09-20 17:03:35"}
+{"level":"info","message":"Sent cup_placed message after got","timestamp":"2025-09-20 17:03:38"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: r-5-40:16-170||2|1","timestamp":"2025-09-20 17:05:37"}
+{"level":"info","message":"Received recipe string - starting drink preparation workflow","timestamp":"2025-09-20 17:05:37"}
+{"level":"info","message":"State changed: cup_placed -> dispensing","timestamp":"2025-09-20 17:05:37"}
+{"level":"info","message":"Dispensing 2 ingredients","timestamp":"2025-09-20 17:05:37"}
+{"level":"info","message":"State changed: dispensing -> blending","timestamp":"2025-09-20 17:05:41"}
+{"level":"info","message":"State changed: blending -> drink_ready","timestamp":"2025-09-20 17:05:45"}
+{"level":"info","message":"Drink preparation completed successfully","timestamp":"2025-09-20 17:05:46"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_initiated","timestamp":"2025-09-20 17:07:58"}
+{"level":"warn","message":"Unhandled input message: process_initiated","timestamp":"2025-09-20 17:07:58"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_initiated","timestamp":"2025-09-20 17:08:58"}
+{"level":"warn","message":"Unhandled input message: process_initiated","timestamp":"2025-09-20 17:08:58"}
+{"level":"info","message":"Received SIGINT, shutting down gracefully...","timestamp":"2025-09-20 17:09:12"}
+{"level":"info","message":"=== Zoe MQTT Simulator Starting ===","timestamp":"2025-09-20 17:09:17"}
+{"apiEnabled":true,"level":"info","machineId":"67ca9f5164a86de336b455e3","message":"Configuration loaded successfully","mqttBroker":"wss://jedfe9bd.ala.asia-southeast1.emqxsl.com:8084/mqtt","timestamp":"2025-09-20 17:09:17"}
+{"level":"info","message":"Connecting to MQTT broker...","timestamp":"2025-09-20 17:09:17"}
+{"level":"info","message":"Connecting to MQTT broker: wss://jedfe9bd.ala.asia-southeast1.emqxsl.com:8084/mqtt","timestamp":"2025-09-20 17:09:17"}
+{"level":"info","message":"Connected to MQTT broker successfully","timestamp":"2025-09-20 17:09:18"}
+{"level":"info","message":"Starting API server...","timestamp":"2025-09-20 17:09:18"}
+{"level":"info","message":"API server started on port 3001","timestamp":"2025-09-20 17:09:18"}
+{"level":"info","message":"Dashboard available at: http://localhost:3001","timestamp":"2025-09-20 17:09:18"}
+{"level":"info","message":"=== Zoe MQTT Simulator Started Successfully ===","timestamp":"2025-09-20 17:09:18"}
+{"apiEnabled":true,"apiPort":3001,"dashboardUrl":"http://localhost:3001","errorSimulationRate":"5.0%","feedbackTopic":"zoe/67ca9f5164a86de336b455e3/feedback","inputTopic":"zoe/67ca9f5164a86de336b455e3/input","level":"info","logLevel":"info","machineId":"67ca9f5164a86de336b455e3","machineName":"Test Zoe Machine","message":"System Information:","randomDelaysEnabled":true,"timestamp":"2025-09-20 17:09:18"}
+{"1":{"currentLevel":500,"maxLevel":1000,"name":"Water"},"14":{"currentLevel":300,"maxLevel":600,"name":"Base Liquid"},"17":{"currentLevel":200,"maxLevel":400,"name":"Sugar Syrup"},"2":{"currentLevel":450,"maxLevel":800,"name":"Chocolate Syrup"},"3":{"currentLevel":380,"maxLevel":800,"name":"Vanilla Syrup"},"4":{"currentLevel":620,"maxLevel":1000,"name":"Milk"},"level":"info","message":"Dispenser Configuration:","timestamp":"2025-09-20 17:09:18"}
+{"level":"info","message":"Subscribed to input topic: zoe/67ca9f5164a86de336b455e3/input","timestamp":"2025-09-20 17:09:18"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: start_drink","timestamp":"2025-09-20 17:09:45"}
+{"level":"info","message":"Received start_drink command - responding with got","timestamp":"2025-09-20 17:09:45"}
+{"level":"info","message":"State updated to: got","timestamp":"2025-09-20 17:09:45"}
+{"level":"info","message":"Sent cup_placed message after 5 seconds","timestamp":"2025-09-20 17:09:48"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: r-5-40:16-170||2|1","timestamp":"2025-09-20 17:09:50"}
+{"level":"info","message":"Received recipe string - starting drink preparation workflow","timestamp":"2025-09-20 17:09:50"}
+{"level":"info","message":"Starting workflow sequence with 5-second intervals","timestamp":"2025-09-20 17:09:50"}
+{"level":"info","message":"Sent dispensing message","timestamp":"2025-09-20 17:09:55"}
+{"level":"info","message":"Dispensing 2 ingredients","timestamp":"2025-09-20 17:09:55"}
+{"level":"info","message":"Sent dispensed message","timestamp":"2025-09-20 17:10:00"}
+{"level":"info","message":"Sent toppings message","timestamp":"2025-09-20 17:10:05"}
+{"level":"info","message":"Sent drink_done message","timestamp":"2025-09-20 17:10:10"}
+{"level":"info","message":"Sent over message - workflow complete","timestamp":"2025-09-20 17:10:15"}
+{"level":"info","loadMessage":"load|1-500:2-450:3-380:4-620:14-300:17-0","message":"Updated dispenser levels and sent load message","timestamp":"2025-09-20 17:10:15"}
+{"level":"info","message":"Received message on zoe/67ca9f5164a86de336b455e3/input: process_initiated","timestamp":"2025-09-20 17:10:39"}
+{"level":"warn","message":"Unhandled input message: process_initiated","timestamp":"2025-09-20 17:10:39"}
+{"level":"info","message":"=== Zoe MQTT Simulator Starting ===","timestamp":"2025-09-20 17:13:10"}
+{"apiEnabled":true,"level":"info","machineId":"67ca9f5164a86de336b455e3","message":"Configuration loaded successfully","mqttBroker":"wss://jedfe9bd.ala.asia-southeast1.emqxsl.com:8084/mqtt","timestamp":"2025-09-20 17:13:10"}
+{"level":"info","message":"Connecting to MQTT broker...","timestamp":"2025-09-20 17:13:10"}
+{"level":"info","message":"Connecting to MQTT broker: wss://jedfe9bd.ala.asia-southeast1.emqxsl.com:8084/mqtt","timestamp":"2025-09-20 17:13:10"}
+{"level":"info","message":"Connected to MQTT broker successfully","timestamp":"2025-09-20 17:13:11"}
+{"level":"info","message":"Starting API server...","timestamp":"2025-09-20 17:13:11"}
+{"level":"info","message":"API server started on port 3001","timestamp":"2025-09-20 17:13:11"}
+{"level":"info","message":"Dashboard available at: http://localhost:3001","timestamp":"2025-09-20 17:13:11"}
+{"level":"info","message":"=== Zoe MQTT Simulator Started Successfully ===","timestamp":"2025-09-20 17:13:11"}
+{"apiEnabled":true,"apiPort":3001,"dashboardUrl":"http://localhost:3001","errorSimulationRate":"5.0%","feedbackTopic":"zoe/67ca9f5164a86de336b455e3/feedback","inputTopic":"zoe/67ca9f5164a86de336b455e3/input","level":"info","logLevel":"info","machineId":"67ca9f5164a86de336b455e3","machineName":"Test Zoe Machine","message":"System Information:","randomDelaysEnabled":true,"timestamp":"2025-09-20 17:13:11"}
+{"1":{"currentLevel":500,"maxLevel":1000,"name":"Water"},"14":{"currentLevel":300,"maxLevel":600,"name":"Base Liquid"},"17":{"currentLevel":200,"maxLevel":400,"name":"Sugar Syrup"},"2":{"currentLevel":450,"maxLevel":800,"name":"Chocolate Syrup"},"3":{"currentLevel":380,"maxLevel":800,"name":"Vanilla Syrup"},"4":{"currentLevel":620,"maxLevel":1000,"name":"Milk"},"level":"info","message":"Dispenser Configuration:","timestamp":"2025-09-20 17:13:11"}
+{"level":"info","message":"Subscribed to input topic: zoe/67ca9f5164a86de336b455e3/input","timestamp":"2025-09-20 17:13:11"}
+{"level":"info","message":"Received SIGINT, shutting down gracefully...","timestamp":"2025-09-20 17:13:13"}

@@ -1,0 +1,46 @@
+{
+  "mqtt": {
+    "broker": "wss://jedfe9bd.ala.asia-southeast1.emqxsl.com:8084/mqtt",
+    "username": "zoe_server",
+    "password": "zoe@2025",
+    "clientId": "zoe-simulator",
+    "keepAlive": 60,
+    "qos": 1,
+    "cleanSession": true
+  },
+  "machine": {
+    "id": "test-machine-001",
+    "name": "Test Zoe Machine"
+  },
+  "simulation": {
+    "enableRandomDelays": true,
+    "errorSimulationRate": 0.05,
+    "maxDelayVariation": 2000,
+    "baseDelays": {
+      "cupDetection": 3000,
+      "dispensingStart": 3000,
+      "perIngredient": 3000,
+      "blending": 3000,
+      "finalReady": 3000
+    }
+  },
+  "dispensers": {
+    "1": {"name": "Water", "currentLevel": 500, "maxLevel": 1000},
+    "2": {"name": "Chocolate Syrup", "currentLevel": 450, "maxLevel": 800},
+    "3": {"name": "Vanilla Syrup", "currentLevel": 380, "maxLevel": 800},
+    "4": {"name": "Milk", "currentLevel": 620, "maxLevel": 1000},
+    "14": {"name": "Base Liquid", "currentLevel": 300, "maxLevel": 600},
+    "17": {"name": "Sugar Syrup", "currentLevel": 200, "maxLevel": 400}
+  },
+  "api": {
+    "port": 3001,
+    "enabled": true
+  },
+  "logging": {
+    "level": "info",
+    "logToFile": true,
+    "filename": "logs/zoe-simulator.log",
+    "maxSize": "10m",
+    "maxFiles": 5
+  }
+}
